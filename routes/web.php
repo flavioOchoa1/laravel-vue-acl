@@ -40,7 +40,7 @@ Route::resource("roles", RoleController::class)
                     ->middleware("permission:roles.edit");
 
 Route::resource("roles", RoleController::class)
-                    ->only(['delete'])
+                    ->only(['destroy'])
                     ->middleware("permission:roles.delete");
 
 Route::resource("roles", RoleController::class)

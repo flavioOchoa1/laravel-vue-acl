@@ -61,7 +61,7 @@ const form = useForm({
                     </label>
                     <!--checkbox-->
                     <label 
-                        v-for="permission in permissions"
+                        v-for="permission in permissions" :key="permission.id"
                         class="flex items-center space-x-2">
                         <input
                             :value="permission"

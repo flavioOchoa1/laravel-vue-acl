@@ -96,7 +96,8 @@ const form = useForm({
                     </label>
                     <!--checkbox-->
                     <label 
-                        v-for="role in roles"
+                        v-for="role in roles" 
+                        :key="role.id"
                         class="flex items-center space-x-2">
                         <input
                             :value="role"

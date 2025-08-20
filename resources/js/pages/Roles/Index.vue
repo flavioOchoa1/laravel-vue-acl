@@ -49,13 +49,13 @@ function deleteRole(id : string) {
                 </tr>
                 </thead>
                 <tbody>
-                <tr v-for="role in roles" class="odd:bg-white odd:dark:bg-gray-900 even:bg-gray-50 even:dark:bg-gray-800 border-b dark:border-gray-700 border-gray-200">
+                <tr v-for="role in roles" :key="role.id" class="odd:bg-white odd:dark:bg-gray-900 even:bg-gray-50 even:dark:bg-gray-800 border-b dark:border-gray-700 border-gray-200">
                     <td class="px-6 py-2 font-medium text-gray-900 dark:text-white">{{ role.id }}</td>
                     <td class="px-6 py-2 text-gray-600 dark:text-gray-300">{{ role.name }}</td>
                     <td class="px-6 py-2 text-gray-600 dark:text-gray-300">
                         <span
-                            v-for="permission in role.permissions"
-                            key="1"
+                            v-for="permission in role.permissions" 
+                            :key="permission.id"
                             class="mr-1 bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded dark:bg-green-900 dark:text-green-300"
                         >
                             {{ permission.name }}
